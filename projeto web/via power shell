@@ -1,0 +1,16 @@
+curl http://localhost:3000/variaveis
+
+curl http://localhost:3000/matematica
+
+curl http://localhost:3000/relacionais
+
+curl http://localhost:3000/logicos
+
+curl http://localhost:3000/condicionais
+
+curl http://localhost:3000/lacos
+
+curl http://localhost:3000/vetores
+
+
+
